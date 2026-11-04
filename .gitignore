@@ -12,6 +12,6 @@ outputs/
 videos/
 wandb/
 
-.vscode/settings.json
-.vscode/launch.json
+.vscode/
+uv.lock
 pyrightconfig.json
