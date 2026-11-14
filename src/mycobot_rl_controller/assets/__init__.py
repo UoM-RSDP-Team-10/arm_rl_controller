@@ -9,3 +9,6 @@ from pathlib import Path
 
 MYCOBOT_RL_CONTROLLER_ASSETS_DIR = Path(__file__).resolve().parent / "data"
 """Path to project-owned asset data."""
+
+MYCOBOT_RL_CONTROLLER_URDF_DIR = Path(__file__).resolve().parent / "urdf"
+"""Path to project-owned URDF descriptions."""
