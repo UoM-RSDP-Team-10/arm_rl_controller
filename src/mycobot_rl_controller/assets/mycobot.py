@@ -4,15 +4,15 @@ import isaaclab.sim as sim_utils
 from isaaclab.actuators import ImplicitActuatorCfg
 from isaaclab.assets import ArticulationCfg
 
-from . import MYCOBOT_RL_CONTROLLER_ASSETS_DIR, MYCOBOT_RL_CONTROLLER_URDF_DIR
-
-MYCOBOT_280_PI_URDF_PATH = MYCOBOT_RL_CONTROLLER_URDF_DIR / "mycobot_280_pi" / "mycobot_280_pi.urdf"
-"""Source URDF. Re-run scripts/tools/convert_urdf.py (Isaac Lab) after editing it."""
+from . import MYCOBOT_RL_CONTROLLER_ASSETS_DIR
 
 MYCOBOT_280_PI_USD_PATH = (
     MYCOBOT_RL_CONTROLLER_ASSETS_DIR / "mycobot_280_pi" / "mycobot_280_pi.usd" / "mycobot_280_pi" / "mycobot_280_pi.usda"
 )
-"""USD converted from :data:`MYCOBOT_280_PI_URDF_PATH`; loads without Kit (Newton / viser)."""
+"""USD converted from ``urdf/mycobot_280_pi/mycobot_280_pi.urdf``; loads without Kit (Newton / viser).
+
+Re-run scripts/tools/convert_urdf.py (Isaac Lab) after editing the URDF.
+"""
 
 MYCOBOT_280_PI_JOINTS = [
     "joint2_to_joint1",
@@ -57,11 +57,6 @@ MYCOBOT_280_PI_CFG = ArticulationCfg(
 """Configuration of the myCobot 280 Pi arm (no end effector) with implicit position actuators."""
 
 
-MYCOBOT_280_PI_ADAPTIVE_GRIPPER_URDF_PATH = (
-    MYCOBOT_RL_CONTROLLER_URDF_DIR / "mycobot_280_pi" / "mycobot_280_pi_adaptive_gripper.urdf"
-)
-"""Source URDF: the arm plus the adaptive gripper fixed to ``joint6_flange``."""
-
 MYCOBOT_280_PI_ADAPTIVE_GRIPPER_USD_PATH = (
     MYCOBOT_RL_CONTROLLER_ASSETS_DIR
     / "mycobot_280_pi_adaptive_gripper"
@@ -69,7 +64,10 @@ MYCOBOT_280_PI_ADAPTIVE_GRIPPER_USD_PATH = (
     / "mycobot_280_pi_adaptive_gripper"
     / "mycobot_280_pi_adaptive_gripper.usda"
 )
-"""USD converted from :data:`MYCOBOT_280_PI_ADAPTIVE_GRIPPER_URDF_PATH`."""
+"""USD converted from ``urdf/mycobot_280_pi/mycobot_280_pi_adaptive_gripper.urdf``.
+
+The arm plus the adaptive gripper fixed to ``joint6_flange``.
+"""
 
 GRIPPER_DRIVE_JOINT = "gripper_controller"
 """The single actuated gripper joint; negative closes, positive opens.
